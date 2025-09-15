@@ -10,8 +10,12 @@
  * @param {number} a - first number
  * @param {number} b - second number
  * @returns {number} - sum of a and b
+ * @throws {Error} - if a or b is not a number
  */
 export function add(a, b) {
+    if ((typeof a !== 'number') || (typeof b !== 'number')) {
+        throw new Error('Cannot add strings!');
+    }
     return a + b;
 }
 

@@ -18,6 +18,9 @@ describe('Math Modue', ()=> {
         it('should thorw error when dividing by zero', ()=> {
             assert.throws(()=> math.divide(20, 0), Error, 'Cannot divide by zero');
         });
+        it('should throw error when adding strings', () => {
+            assert.throws(() => math.add("two", "five"), Error, 'you can only add numbers')
+        })
     });
     describe('Advanced operations', ()=> {
         it('should calculate power correctly', ()=> {
