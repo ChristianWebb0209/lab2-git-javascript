@@ -16,10 +16,10 @@ describe('Math Modue', ()=> {
             assert.equal(math.add(5, 3), 8);
         });
         it('should thorw error when dividing by zero', ()=> {
-            assert.throws(()=> math.divide(20, 0), Error, 'Cannot divide by zero');
+            assert.throws(()=> math.divide(20, 0), /Cannot divide by zero/);
         });
         it('should throw error when adding strings', () => {
-            assert.throws(() => math.add("two", "five"), Error, 'you can only add numbers')
+            assert.throws(() => math.add("two", "five"), /Cannot add strings!/)
         })
     });
     describe('Advanced operations', ()=> {
@@ -27,7 +27,10 @@ describe('Math Modue', ()=> {
             assert.equal(math.power(2, 8), 256);
         });
         it('should throw error for negative square root', ()=> {
-            assert.throws(()=> math.sqrt(-1), Error, 'Cannot take the square root of a negative number');
+            assert.throws(()=> math.sqrt(-1), /Cannot take the square root of a negative number/);
+        });
+        it('should throw error for negative factorial', ()=> {
+            assert.throws(()=> math.factorial(-1), /Cannot take the factorial of a negative number/);
         });
     });
 })
@@ -38,7 +41,10 @@ describe('String Module', ()=> {
             assert.equal(strings.reverse('hello'), 'olleh');
         });
         it('should throw error when reversing non-string', ()=> {
-            assert.throws(()=> strings.reverse(123), Error, 'Input has to be a string');
+            assert.throws(()=> strings.reverse(123), /Input must be a string/);
+        });
+        it('should throw error when palindrom-ing non-string', ()=> {
+            assert.throws(()=> strings.isPalindrome(123), /Input must be a string/);
         });
     });
 });
@@ -50,7 +56,10 @@ describe('Array Module', ()=> {
             assert.equal(arrays.sum([]), 0);
         });
         it('should throw error for empty array average', ()=> {
-            assert.throws(()=> arrays.average([]), Error, 'Array has to not be empty');
+            assert.throws(()=> arrays.average([]), /must be an array and not empty/);
+        });
+        it('should throw error for filtereven being non-array', ()=> {
+            assert.throws(()=> arrays.filterEven(123), /must be an array/);
         });
     });
 });
