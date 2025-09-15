@@ -18,3 +18,8 @@ Christian Webb -
 
 ## License
 MIT
+
+## Features
+- **Math utilities**: basic arithmetic, factorial, powers
+- **String utilities**: reverse, capitalize, palindrome checking
+- **Array utilities**: sum, average, filtering, duplicate removal
