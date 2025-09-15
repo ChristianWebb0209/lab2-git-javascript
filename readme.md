@@ -16,5 +16,5 @@ node index.js
 Christian Webb -
 [christianwebb@sandiego.edu](mailto:christianwebb@sandiego.edu)
 
-##License
+## License
 MIT
