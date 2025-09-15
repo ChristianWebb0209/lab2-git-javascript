@@ -11,7 +11,7 @@
  * @param {number} b - second number
  * @returns {number} - sum of a and b
  */
-function add(a, b) {
+export function add(a, b) {
     return a + b;
 }
 
@@ -21,7 +21,7 @@ function add(a, b) {
  * @param {number} b - second number
  * @returns {number} - difference of a and b
  */
-function subtract(a, b) {
+export function subtract(a, b) {
     return a - b;
 }
 
@@ -31,7 +31,7 @@ function subtract(a, b) {
  * @param {number} b - second number
  * @returns {number} - product of a and b
  */
-function multiply(a, b) {
+export function multiply(a, b) {
     return a * b;
 }
 
@@ -42,7 +42,7 @@ function multiply(a, b) {
  * @returns {number} - quotient of a and b
  * @throws {Error} - if b is zero
  */
-function divide(a, b) {
+export function divide(a, b) {
     if (b === 0) {
         throw new Error("Cannot divide by zero");
     }
@@ -58,7 +58,7 @@ function divide(a, b) {
  * @param {number} exponent - exponent number
  * @returns {number} - base raised to the power of exponent
  */
-function power(base, exponent) {
+export function power(base, exponent) {
     return Math.pow(base, exponent);
 }
 
@@ -69,7 +69,7 @@ function power(base, exponent) {
  * @returns {number} - square root of n
  * @throws {Error} - if n is negative
  */
-function sqrt(n){
+export function sqrt(n){
     if (n < 0) {
         throw new Error("Cannot take the square root of a negative number");
     }
@@ -83,7 +83,7 @@ function sqrt(n){
  * @returns {number} - factorial of num
  * @throws {Error} - if n is negative
  */
-function factorial(n){
+export function factorial(n){
     if (n < 0) {
         throw new Error("Cannot take the factorial of a negative number");
     }
