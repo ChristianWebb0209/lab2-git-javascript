@@ -41,7 +41,10 @@ export function average(arr) {
  */
 
 export function filterEven(arr) {
-    return "stubbed";
+    if (!Array.isArray(arr)) {
+        throw new Error('must be an array');
+    }
+    return arr.filter(num => num % 2 === 0);
 }
 
 /**
@@ -53,7 +56,10 @@ export function filterEven(arr) {
  */
 
 export function filterOdd(arr) {
-    return "stubbed";
+    if (!Array.isArray(arr)) {
+        throw new Error('must be an array');
+    }
+    return arr.filter(num => num % 2 !== 0);
 }
 
 /**
@@ -64,6 +70,9 @@ export function filterOdd(arr) {
  */
 
 export function removeDuplicates(arr) {
-    return "stubbed";
+    if (!Array.isArray(arr)) {
+        throw new Error('must be an array');
+    }
+    return [...new Set(arr)];
 }
 
