@@ -6,7 +6,7 @@
 
 import * as math from './math.js';
 import * as strings from './strings.js';
-import * as arrays from './array.js';
+import * as arrays from './arrays.js';
 
 console.log('=== TESTING MATH MODULE ===');
 console.log('add(5, 3) =', math.add(5, 3));

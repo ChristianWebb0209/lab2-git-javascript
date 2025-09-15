@@ -1,7 +1,7 @@
 
 /**
  * array utiliteis for lab 2
- * @file 'array.js'
+ * @file 'arrays.js'
  * @author 'Christian Webb'
  */
 
@@ -13,7 +13,10 @@
  */
 
 export function sum(arr) {
-    return "stubbed";
+    if (!Array.isArray(arr)) {
+        throw new Error('must be an array');
+    }
+    return arr.reduce((sum, num) => sum + num, 0);
 }
 
 /**
@@ -24,7 +27,10 @@ export function sum(arr) {
  */
 
 export function average(arr) {
-    return "stubbed";
+    if (!Array.isArray(arr) || arr.length === 0) {
+        throw new Error('must be an array and not empty');
+    }
+    return sum(arr) / arr.length;
 }
 
 /**
